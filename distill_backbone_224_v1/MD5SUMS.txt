@@ -1,0 +1,1 @@
+960f7429cb509df28fd45e7370e41c8a  distill_backbone_224.pt

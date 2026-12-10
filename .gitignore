@@ -24,3 +24,4 @@ configs/*.local.yaml
 /.local-runtime/
 /.venv/
 /reports/local_machine/
+distill_backbone_224_v1.tar.gz
