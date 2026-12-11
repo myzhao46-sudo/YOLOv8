@@ -1,0 +1,42 @@
+[
+  {
+    "name": "distill_backbone_224_v1",
+    "bytes": 0,
+    "is_file": false
+  },
+  {
+    "name": "distill_backbone_224_v1/MD5SUMS.txt",
+    "bytes": 58,
+    "is_file": true,
+    "sha256": "f742d949336977e2e0cf4f9b087e1adc30cc8fd36075996dfd1a30fd459cd3b7",
+    "matches_extracted": true
+  },
+  {
+    "name": "distill_backbone_224_v1/distill_backbone_224.pt",
+    "bytes": 205120163,
+    "is_file": true,
+    "sha256": "a7784bf77c13fe52d62336d734743df08a5d5e96193ecdaa234bdad160133d02",
+    "matches_extracted": true
+  },
+  {
+    "name": "distill_backbone_224_v1/README.md",
+    "bytes": 3815,
+    "is_file": true,
+    "sha256": "37d1edcc1a9ece34911d80c7a5e8ca1a525db4969c6dc745ee3816d7caca6e58",
+    "matches_extracted": true
+  },
+  {
+    "name": "distill_backbone_224_v1/load_backbone.py",
+    "bytes": 2166,
+    "is_file": true,
+    "sha256": "9d4e87af7e24247b5567f269d3240a974b7e888acb5d792c524534c92656af70",
+    "matches_extracted": true
+  },
+  {
+    "name": "distill_backbone_224_v1/finetune_template.py",
+    "bytes": 2515,
+    "is_file": true,
+    "sha256": "8fe312ca5a8c1d13f72d3bde24b5babd665b0bb8760167ebf6492e95b6f268f6",
+    "matches_extracted": true
+  }
+]

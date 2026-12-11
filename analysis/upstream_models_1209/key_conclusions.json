@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10",
+  "A_classes": {
+    "0": "ship",
+    "1": "airplane",
+    "2": "oil_tank",
+    "3": "harbor",
+    "4": "airport"
+  },
+  "A_has_bridge": false,
+  "B_contains_neck_head": true,
+  "B_semantic_classes_saved": false,
+  "B_to_A_backbone_shape_compatible": true,
+  "A_B_exact_lineage": "not_confirmed",
+  "A_backbone_B_cosine": 0.5384949647904737,
+  "teacher_candidate": "A_after_loader_compatibility",
+  "incremental_candidate": "A_for_preserving_five_classes; B_for_initialization_control",
+  "direct_inference_executed": false,
+  "training_or_evaluation_executed": false,
+  "critical_compatibility": "fused 3/5-channel heads have no pe; current get_cls_pe defaults to 80; legacy loaders hard-code seg/3 classes",
+  "report": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\analysis\\upstream_models_1209\\report.md"
+}

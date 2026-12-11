@@ -1,0 +1,9 @@
+﻿{
+    "cwd":  "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8",
+    "branch":  "harbor_expert_poc",
+    "commit":  "9098118ebeb0979daec30e904cfead829cfcd54f",
+    "git_status":  [
+                       "?? analysis/"
+                   ],
+    "git_executable":  "C:\\Users\\wangwei\\AppData\\Local\\GitHubDesktop\\app-3.7.1\\resources\\app\\git\\cmd\\git.exe"
+}

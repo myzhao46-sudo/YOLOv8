@@ -1,0 +1,153 @@
+{
+  "models": {
+    "old": {
+      "file_bytes": 23885172,
+      "sha256": "50f306b0e2e50de49fe632377b8b4adcdd8c4f6eef50af3cff075a6a9b9415bd",
+      "parameters": 11791257,
+      "parameter_tensors": 219,
+      "state_keys": 417,
+      "state_bytes": 23625026,
+      "zip_storage_bytes": 23680610,
+      "dtypes": {
+        "torch.float16": {
+          "numel": 11812249,
+          "bytes": 23624498,
+          "tensors": 351
+        },
+        "torch.int64": {
+          "numel": 66,
+          "bytes": 528,
+          "tensors": 66
+        }
+      },
+      "components": {
+        "backbone_0_8": {
+          "keys": 150,
+          "numel": 4431353,
+          "parameters": 4422816,
+          "bytes": 8862856
+        },
+        "SPPF_9": {
+          "keys": 12,
+          "numel": 658434,
+          "parameters": 656896,
+          "bytes": 1316880
+        },
+        "neck_10_21": {
+          "keys": 108,
+          "numel": 3947538,
+          "parameters": 3939840,
+          "bytes": 7895184
+        },
+        "head_22": {
+          "keys": 147,
+          "numel": 2774990,
+          "parameters": 2771705,
+          "bytes": 5550106
+        }
+      },
+      "trainable_saved_numel": 0,
+      "all_finite": true
+    },
+    "A": {
+      "file_bytes": 87668474,
+      "sha256": "2c5858b721da6a8a410cf00f500d926e9b6f3f9fedd6dc4e236f0ddce09e908d",
+      "parameters": 43633695,
+      "parameter_tensors": 304,
+      "state_keys": 595,
+      "state_bytes": 87361094,
+      "zip_storage_bytes": 87416678,
+      "dtypes": {
+        "torch.float16": {
+          "numel": 43680159,
+          "bytes": 87360318,
+          "tensors": 498
+        },
+        "torch.int64": {
+          "numel": 97,
+          "bytes": 776,
+          "tensors": 97
+        }
+      },
+      "components": {
+        "backbone_0_8": {
+          "keys": 294,
+          "numel": 19173361,
+          "parameters": 19151680,
+          "bytes": 38347016
+        },
+        "SPPF_9": {
+          "keys": 12,
+          "numel": 658434,
+          "parameters": 656896,
+          "bytes": 1316880
+        },
+        "neck_10_21": {
+          "keys": 204,
+          "numel": 18257954,
+          "parameters": 18238464,
+          "bytes": 36516112
+        },
+        "head_22": {
+          "keys": 85,
+          "numel": 5590507,
+          "parameters": 5586655,
+          "bytes": 11181086
+        }
+      },
+      "trainable_saved_numel": 0,
+      "all_finite": true
+    },
+    "B": {
+      "file_bytes": 205120163,
+      "sha256": "a7784bf77c13fe52d62336d734743df08a5d5e96193ecdaa234bdad160133d02",
+      "parameters": 51165430,
+      "parameter_tensors": 358,
+      "state_keys": 688,
+      "state_bytes": 204879304,
+      "zip_storage_bytes": 204879304,
+      "dtypes": {
+        "torch.float32": {
+          "numel": 51219606,
+          "bytes": 204878424,
+          "tensors": 578
+        },
+        "torch.int64": {
+          "numel": 110,
+          "bytes": 880,
+          "tensors": 110
+        }
+      },
+      "components": {
+        "backbone_0_8": {
+          "keys": 294,
+          "numel": 19173361,
+          "parameters": 19151680,
+          "bytes": 76693640
+        },
+        "SPPF_9": {
+          "keys": 12,
+          "numel": 658434,
+          "parameters": 656896,
+          "bytes": 2633744
+        },
+        "neck_10_21": {
+          "keys": 204,
+          "numel": 18257954,
+          "parameters": 18238464,
+          "bytes": 73031952
+        },
+        "head_22": {
+          "keys": 178,
+          "numel": 13129967,
+          "parameters": 13118390,
+          "bytes": 52519968
+        }
+      },
+      "trainable_saved_numel": 0,
+      "all_finite": true
+    }
+  },
+  "source_files_unchanged": true,
+  "archive_extracted_matches": true
+}

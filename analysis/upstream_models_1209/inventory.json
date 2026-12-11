@@ -1,0 +1,58 @@
+[
+  {
+    "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\ultralytics\\best.pt",
+    "bytes": 23885172,
+    "MB": 23.885172,
+    "MiB": 22.778675079345703,
+    "sha256": "50f306b0e2e50de49fe632377b8b4adcdd8c4f6eef50af3cff075a6a9b9415bd"
+  },
+  {
+    "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\best_1209.pt",
+    "bytes": 87668474,
+    "MB": 87.668474,
+    "MiB": 83.6071720123291,
+    "sha256": "2c5858b721da6a8a410cf00f500d926e9b6f3f9fedd6dc4e236f0ddce09e908d"
+  },
+  {
+    "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\distill_backbone_224_v1\\distill_backbone_224.pt",
+    "bytes": 205120163,
+    "MB": 205.120163,
+    "MiB": 195.61783123016357,
+    "sha256": "a7784bf77c13fe52d62336d734743df08a5d5e96193ecdaa234bdad160133d02"
+  },
+  {
+    "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\distill_backbone_224_v1\\finetune_template.py",
+    "bytes": 2515,
+    "MB": 0.002515,
+    "MiB": 0.0023984909057617188,
+    "sha256": "8fe312ca5a8c1d13f72d3bde24b5babd665b0bb8760167ebf6492e95b6f268f6"
+  },
+  {
+    "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\distill_backbone_224_v1\\load_backbone.py",
+    "bytes": 2166,
+    "MB": 0.002166,
+    "MiB": 0.0020656585693359375,
+    "sha256": "9d4e87af7e24247b5567f269d3240a974b7e888acb5d792c524534c92656af70"
+  },
+  {
+    "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\distill_backbone_224_v1\\MD5SUMS.txt",
+    "bytes": 58,
+    "MB": 5.8e-05,
+    "MiB": 5.53131103515625e-05,
+    "sha256": "f742d949336977e2e0cf4f9b087e1adc30cc8fd36075996dfd1a30fd459cd3b7"
+  },
+  {
+    "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\distill_backbone_224_v1\\README.md",
+    "bytes": 3815,
+    "MB": 0.003815,
+    "MiB": 0.0036382675170898438,
+    "sha256": "37d1edcc1a9ece34911d80c7a5e8ca1a525db4969c6dc745ee3816d7caca6e58"
+  },
+  {
+    "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\distill_backbone_224_v1.tar.gz",
+    "bytes": 147149226,
+    "MB": 147.149226,
+    "MiB": 140.3324375152588,
+    "sha256": "acc3309e598d821ad9ddb419674cf64d77da80f4f788a323e1f42ecea0aa3509"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "source_file_sha256_unchanged": 8,
+  "B_passive_equals_weights_only_all_tensors": 688,
+  "unknown_global_rejected_without_execution": true,
+  "scripts_AST_valid": true,
+  "training": false,
+  "dataset_evaluation": false,
+  "model_forward": false,
+  "GPU_use": false,
+  "report_exists": true
+}

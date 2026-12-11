@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\wangwei\\Documents\\GitHub\\datasets",
+  "weights_dir": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\weights",
+  "runs_dir": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\runs",
+  "uuid": "400f5a2429a739807351d788099ea1e5f9397b8f42f6135e5c9c39f76fa4adf1",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

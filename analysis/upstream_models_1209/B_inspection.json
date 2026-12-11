@@ -1,0 +1,63 @@
+{
+  "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\distill_backbone_224_v1\\distill_backbone_224.pt",
+  "file_bytes": 205120163,
+  "sha256": "a7784bf77c13fe52d62336d734743df08a5d5e96193ecdaa234bdad160133d02",
+  "zip_storage_bytes": 204879304,
+  "zip_crc_passed": true,
+  "pickle_globals": [
+    "collections OrderedDict",
+    "torch FloatStorage",
+    "torch LongStorage",
+    "torch._utils _rebuild_tensor_v2"
+  ],
+  "save_form": "pure OrderedDict state_dict",
+  "state_prefix_mapping": "remove exactly one leading model.",
+  "checkpoint_keys": null,
+  "parameter_classification": "inferred from standard weight/bias vs BatchNorm buffer suffixes",
+  "requires_grad_note": "stored tensor flags do not establish distillation freeze policy",
+  "state_keys": 688,
+  "parameter_tensors": 358,
+  "parameters": 51165430,
+  "trainable_saved_numel": 0,
+  "dtype_numel": {},
+  "state_bytes": 204879304,
+  "dtypes": {
+    "torch.float32": {
+      "numel": 51219606,
+      "bytes": 204878424,
+      "tensors": 578
+    },
+    "torch.int64": {
+      "numel": 110,
+      "bytes": 880,
+      "tensors": 110
+    }
+  },
+  "components": {
+    "backbone_0_8": {
+      "keys": 294,
+      "numel": 19173361,
+      "parameters": 19151680,
+      "bytes": 76693640
+    },
+    "SPPF_9": {
+      "keys": 12,
+      "numel": 658434,
+      "parameters": 656896,
+      "bytes": 2633744
+    },
+    "neck_10_21": {
+      "keys": 204,
+      "numel": 18257954,
+      "parameters": 18238464,
+      "bytes": 73031952
+    },
+    "head_22": {
+      "keys": 178,
+      "numel": 13129967,
+      "parameters": 13118390,
+      "bytes": 52519968
+    }
+  },
+  "all_finite": true
+}
