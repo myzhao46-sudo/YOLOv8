@@ -1,0 +1,15 @@
+# Local RTX 5060 smoke. Full training data are deliberately not configured.
+weights: C:/Users/wangwei/Documents/GitHub/YOLOv8/best_1209.pt
+sha256: 2c5858b721da6a8a410cf00f500d926e9b6f3f9fedd6dc4e236f0ddce09e908d
+dataset: F:/dataset_open_final
+device: cuda:0
+imgsz: 1024
+seed: 42
+threads: 8
+batch: 2
+lr: 0.001
+weight_decay: 0.0005
+grad_clip: 10.0
+conf: 0.001
+iou: 0.7
+max_det: 300

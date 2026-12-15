@@ -1,0 +1,16 @@
+role,image
+query,images/val/sar_sar_fair_fsi_trainval_GF3_MYN_FSI_030146_E122.0_N30.0_20220502_L1A_VV_L10000000008_00512_15886.png
+query,images/val/m4opt_11823.jpg
+candidate,images/val/sar_sar_fair_fsi_test_GF3_KAS_FSI_036446_E121.4_N30.2_20230713_L1A_HH_L10000000007_04608_02930.png
+candidate,images/val/rgb_rgb_above_ground_storage_tank_m_3108916_ne_16_060_20181028_03_11.png
+candidate,images/val/m4opt_11656.jpg
+history,images/val/21_IR_00267.jpg
+history,images/val/rgb_rgb_adcos_3761.png
+history,images/val/rgb_rgb_mar20_474.png
+history,images/val/m4opt_1275.jpg
+history,images/val/sar_sar_msod_vv_test_42344.png
+eval,images/val/22_RGB_01442.jpg
+eval,images/val/sar_sar_fair_sl_trainval_GF3B_MYC_SL_005210_E117.3_N39.2_20221119_L1A_HH_L10000118121_08192_10350.png
+eval,images/val/rgb_rgb_ot_01_4_5.png
+eval,images/val/sar_sar_msod_vh_train_1067.png
+eval,images/val/m4sar_10180.jpg

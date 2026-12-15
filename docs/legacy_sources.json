@@ -1,0 +1,212 @@
+{
+  "base": "ffb14dbf8d6b039554274dc4609248681579ed94",
+  "branch": "yoloe5-data-pool",
+  "worktree": "D:\\YOLOv8_yoloe5_data_pool",
+  "origin": "https://github.com/myzhao46-sudo/YOLOv8.git",
+  "local_bridge": "ffb14dbf8d6b039554274dc4609248681579ed94",
+  "remote_matching_branch": "distill_pipeline_clean",
+  "remote_has_bridge_plugin_proto": false,
+  "untracked_count": 35,
+  "files": [
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\DIAG_EBASE_README.md",
+      "bytes": 6691,
+      "sha256": "ea6ef1e16b656ebbc796f910c27297f746097e4822badb6bf71cd2a594e0f811"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\PROTO_RGB_README.md",
+      "bytes": 6287,
+      "sha256": "0bb56068c887639c3efa72c5259dcba0f0ea21c609720eec5718fd8ed45b630f"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\PROTO_STEP1_README.md",
+      "bytes": 8308,
+      "sha256": "d8aed361dcda1c9e2ca5b01306fe354fb0dfcb99aa9b15cf6f1692b77bb18bd5"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\PROTO_STEP3_RGB_README.md",
+      "bytes": 11509,
+      "sha256": "2ec0c11ee929e5627e80e5bb5a0e699df57d0f42a8c485ac08d08515df91f902"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\config_diag.yaml",
+      "bytes": 2379,
+      "sha256": "760503c7bc88a395b1efe9c3418fe6463f7a426f322e502fa0fc4b16bee67d7c"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\config_step1.yaml",
+      "bytes": 1779,
+      "sha256": "c3f035f67e8255b8853a2c8dc5f27db6211357b8f8ea40cca1c5ff5fb9d4acdb"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\config_step1_rgb.yaml",
+      "bytes": 499,
+      "sha256": "f1193642f9a7180fce1826be40ac2802d03a294d38ffa22a3f94d7856f91de6e"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\config_step2_rgb.yaml",
+      "bytes": 1054,
+      "sha256": "77288176d86ac94c6431e20a8f1cadcc967ec1ac984f2b2f5c0831e3d7a9c147"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\config_step3_rgb.yaml",
+      "bytes": 1500,
+      "sha256": "5fd9e5eed9115dacecd558409405b092420e29f7fcd04a26c3cf880312f55e5f"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\run_diag.ps1",
+      "bytes": 2274,
+      "sha256": "babb60ebb6b749d89850847b2647b11881d3b21d526e6b21687c009140374d60"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\run_step1.ps1",
+      "bytes": 2564,
+      "sha256": "cf8a476c96101ca00cabbc7201069695d87f01893810bd46420d65d14f0e5380"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\run_step1_rgb.ps1",
+      "bytes": 341,
+      "sha256": "b96ecef4dc91fd4c48d7a553063152bb9b10119300fc5294389d70d6ed4a4930"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\run_step2_rgb.ps1",
+      "bytes": 341,
+      "sha256": "b7ee9cfe36a4dfb0ecaecc6fd8b6ece172893dbb1907efd70b4f0d0b1b37ecdf"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\run_step3_rgb.ps1",
+      "bytes": 1528,
+      "sha256": "3e818145f13cdcd85d2b9eb3bef736903357789fc76e0ecb6c2e2367b18bfb3a"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\common.py",
+      "bytes": 6936,
+      "sha256": "aaaaea34d8aa10e3afd915076286fa78758a079d06a29c74476eb796eb301f30"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\diag_ebase.py",
+      "bytes": 63870,
+      "sha256": "fb476b853da0daff453727e4329be0b1506a64b616c7dd74ae5c204cbc06841b"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\evaluation.py",
+      "bytes": 9429,
+      "sha256": "acd06cdf6918eb143fc8cf698472f8977bc93777cc15bc10feee02e3dd10e298"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\features.py",
+      "bytes": 2224,
+      "sha256": "caa74a1cc9d252c5aef5f65a90187a67be39fa391ce24a07d260fe8054f4c4a0"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step1.py",
+      "bytes": 29243,
+      "sha256": "4c6d95ebf2d7527bd586467c1e88fb3a618938b9142599f1367189030236fead"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\acceptance.py",
+      "bytes": 5671,
+      "sha256": "189e3a52125a1b6f11c191ceaf7386a301d029d53baa9ca50f6617db43e3bfc6"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\analyze_results.py",
+      "bytes": 19025,
+      "sha256": "91a3d92534efbe3189911a05541d0e0bc5518454ef43f1d3a3ac147b56cd3210"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\checks.py",
+      "bytes": 3902,
+      "sha256": "ee7d337e99d0f485803a928a6377658f8aa1461861da4e8330bb9c21ef333a2b"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\core.py",
+      "bytes": 2884,
+      "sha256": "4aff45f4b11be52947823b8524d19e1f6b0011bc6d44958a9466dff698b770dd"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\data.py",
+      "bytes": 12800,
+      "sha256": "db26667a96dfe1a675655ec33ee90ece65e18c01d74224e372f1611718716680"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\engine.py",
+      "bytes": 11611,
+      "sha256": "804ad7bd874f62296577e71354a9d4ead11a6b3d7eb88ed3f5c6dca70b1bc6dd"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\main.py",
+      "bytes": 30447,
+      "sha256": "2964f71d172ecb8b7b5b20400740bb239628b6f72afe8eded91bec6c6d073de0"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\plugin.py",
+      "bytes": 3121,
+      "sha256": "ea69497ceeeb6f8f434d7367289ede4d556e9d48b37a46346777559b56371d67"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\retrieval.py",
+      "bytes": 7138,
+      "sha256": "89e2fd15a189e547838b9e5d8347ce12b5a90d2e6d335378f0d9738a83a06167"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\test_replay_isolation.py",
+      "bytes": 3942,
+      "sha256": "ac667a63830de11c6642b8869217adf94a10398d2748e0eb9d6257fec58b5a1c"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_plugin_proto\\step3_rgb\\verify_replay_fix.py",
+      "bytes": 4672,
+      "sha256": "b889f578f0e2982df5209324d1c2b1c994d45daa4b2b08e56e3268235b4a554b"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_rgb\\checks_rgb.py",
+      "bytes": 3065,
+      "sha256": "035b7615abb9a4ac5cf6700b521197e53135fab4f832cf5acdc8bacfb447e8d7"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_rgb\\rgb_pipeline.py",
+      "bytes": 14897,
+      "sha256": "59f23709f912150d07a4b26462fab9d920029e3038b3e7d35c005644189e1bbc"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_rgb\\rgb_retrieval.py",
+      "bytes": 24232,
+      "sha256": "434e881e394bb576da433ec807d0fc784cd34abd7f9f038b91140bb6ebf11386"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\bridge_rgb\\run_rgb_pipeline.ps1",
+      "bytes": 2138,
+      "sha256": "1250a6fdeea4d9b7a7a6f7d8f3d5866a146b8dfdf3ab204e10638d9be941976c"
+    },
+    {
+      "path": "D:\\YOLOv8_bridge_plugin_proto\\tools\\run_scale_v2_supplement.py",
+      "bytes": 14456,
+      "sha256": "6a8ace2d50f5f7e58eb5f4baf429a5d03818eef3b48f5875ae27dd04269dece2"
+    },
+    {
+      "path": "D:\\bridge_proto\\step3\\rgb_20261123_replayfix_mixed_replay\\report.md",
+      "bytes": 15959,
+      "sha256": "4002672209d2a00161ed119772ff03d4224f3d45841c2a801695f37aef05cf92"
+    },
+    {
+      "path": "D:\\bridge_proto\\step3\\rgb_20261123_replayfix_mixed_replay\\resolved_config.yaml",
+      "bytes": 3211,
+      "sha256": "f1a2d91b1b2a893094c920ab425f80402337b3db234afc31fed1fd869fafc7d1"
+    },
+    {
+      "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\analysis\\upstream_models_1209\\report.md",
+      "bytes": 29786,
+      "sha256": "8f3d0cfacf3ec654b408b1bc9d404a022633e5f1548f64ee21ebe4370b88a9ce"
+    },
+    {
+      "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\analysis\\dataset_open_final_val_test_audit\\report.md",
+      "bytes": 21194,
+      "sha256": "f516f126985d71b35ea98cb8efcac6e3f4ae95242e90bbc4a668a2993130fefe"
+    },
+    {
+      "path": "C:\\Users\\wangwei\\Documents\\GitHub\\YOLOv8\\best_1209.pt",
+      "bytes": 87668474,
+      "sha256": "2c5858b721da6a8a410cf00f500d926e9b6f3f9fedd6dc4e236f0ddce09e908d"
+    }
+  ]
+}

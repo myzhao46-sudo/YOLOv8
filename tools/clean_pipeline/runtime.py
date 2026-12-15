@@ -47,7 +47,7 @@ def assert_local_imports() -> dict[str, str]:
                 if not path.is_relative_to(ROOT):
                     raise RuntimeError(f"Foreign project import: {name}: {path}; expected {ROOT}")
                 origins[name] = str(path)
-    for name in ("ultralytics", "ultralytics.nn.tasks", "tools.eval.eval_late_fusion_ship_bridge"):
+    for name in ("ultralytics", "ultralytics.nn.tasks"):
         if name in origins:
             print(f"[local import] {name}: {origins[name]}", flush=True)
     return origins
